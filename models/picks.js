@@ -29,9 +29,9 @@ const Picks = db.define('Picks', {
         allowNull: false
     }
 }, {
-    modelName: 'bans',
+    modelName: 'picks',
     freezeTableName: true,
-    tableName: 'bans',
+    tableName: 'picks',
     timestamps: false
 });
 
