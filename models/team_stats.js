@@ -16,6 +16,10 @@ const Team_Stats = db.define('Team_Stats', {
             key: 'games_id'
         }
     },
+    first_pick: {
+        type:DataTypes.BOOLEAN,
+        allowNull: false
+    },
     teams_id: {
         type: DataTypes.INTEGER,
         allowNull: false,
