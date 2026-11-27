@@ -1,19 +1,28 @@
 'use strict';
+const fs = require('fs');
 const path = require('path');
-const readCsv = require('../utils/readCsv.js');
+const csv = require('csv-parser');
+const filePath = 'data/champions.csv';
 
 /** @type {import('sequelize-cli').Migration} */
 module.exports = {
   async up(queryInterface, Sequelize) {
-    const rows = await readCsv(path.join(__dirname, 'data/champions.csv'));
-    const records = rows.map((row) => ({
-      name: row.Name.trim(),
-      title: row.Title.trim(),
-      class: row.Class.trim(),
-      release_date: row.Date.trim()
-    }));
-
-    await queryInterface.bulkInsert('Champions', records, {});
+  const ChampionData = await new Promise((resolve, reject) => {
+    const results = [];
+    fs.createReadStream(path.join(__dirname, filePath))
+      .pipe(csv())
+      .on('data', (row) => {
+        results.push({
+          name: row.Name.trim(),
+          title: row.Title.trim(),
+          class: row.Class.trim(),
+          release_date: row.Date.trim()
+        });
+      })
+      .on('end', () => resolve(results))
+      .on('error', reject);
+    });
+    await queryInterface.bulkInsert('Champions', ChampionData, {});
   },
 
   async down (queryInterface, Sequelize) {

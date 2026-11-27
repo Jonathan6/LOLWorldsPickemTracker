@@ -67,21 +67,22 @@ Kennen, The Heart of the Tempest, Specialist, 2010-04-08
 Kha'Zix, The Voidreaver, Assassin, 2012-09-27
 Kindred, The Eternal Hunters, Marksman, 2015-10-14
 Kled, The Cantankerous Cavalier, Skirmisher, 2016-08-10
-Kog'Maw, The Mouth of the Abyss, Artillery, 2010-06-24
-LeBlanc, The Deceiver, Burst, 2010-11-02
+Kog'Maw, The Mouth of the Abyss, Marksman, 2010-06-24
+LeBlanc, The Deceiver, Burst/Assassin, 2010-11-02
 Lee Sin, The Blind Monk, Diver, 2011-04-01
 Leona, The Radiant Dawn, Vanguard, 2011-07-13
 Lillia, The Bashful Bloom, Skirmisher, 2020-07-22
-Lissandra, The Ice Witch, Battlemage, 2013-04-30
+Lissandra, The Ice Witch, Burst, 2013-04-30
+Locke, The Ashen Exorcist, Assassin, 2026-06-24
 Lucian, The Purifier, Marksman, 2013-08-22
 Lulu, The Fae Sorceress, Enchanter, 2012-03-20
-Lux, The Lady of Luminosity, Burst, 2010-10-19
+Lux, The Lady of Luminosity, Burst/Artillery, 2010-10-19
 Malphite, Shard of the Monolith, Vanguard, 2009-09-02
 Malzahar, The Prophet of the Void, Battlemage, 2010-06-01
 Maokai, The Twisted Treant, Vanguard, 2011-02-16
 Master Yi, The Wuju Bladesman, Skirmisher, 2009-02-21
-Mel, The Soul's Reflection, Burst, 2025-01-23
-Milio, The Gentle Flame, Enchanter, 2023-03-22
+Mel, The Soul's Reflection, Artillery, 2025-01-23
+Milio, The Gentle Flame, Enchanter, 2023-03-23
 Miss Fortune, The Bounty Hunter, Marksman, 2010-09-08
 Mordekaiser, The Iron Revenant, Juggernaut, 2010-02-24
 Morgana, The Fallen, Catcher, 2009-02-21
@@ -89,7 +90,7 @@ Naafiri, The Hound of a Hundred Bites, Assassin, 2023-07-19
 Nami, The Tidecaller, Enchanter, 2012-12-07
 Nasus, The Curator of the Sands, Juggernaut, 2009-10-01
 Nautilus, The Titan of the Depths, Vanguard, 2012-02-14
-Neeko, The Curious Chameleon, Burst, 2018-12-05
+Neeko, The Curious Chameleon, Burst/Catcher, 2018-12-05
 Nidalee, The Bestial Huntress, Specialist, 2009-12-17
 Nilah, The Joy Unbound, Skirmisher, 2022-07-13
 Nocturne, The Eternal Nightmare, Assassin, 2011-03-15
@@ -101,39 +102,39 @@ Pantheon, The Unbreakable Spear, Diver, 2010-02-02
 Poppy, Keeper of the Hammer, Warden, 2010-01-13
 Pyke, The Bloodharbor Ripper, Assassin/Catcher, 2018-05-31
 Qiyana, Empress of the Elements, Assassin, 2019-06-28
-Quinn, Demacia's Wings, Marksman, 2013-03-01
+Quinn, Demacia's Wings, Specialist, 2013-03-01
 Rakan, The Charmer, Catcher, 2017-04-19
-Rammus, The Armordillo, Warden, 2009-03-10
+Rammus, The Armordillo, Vanguard, 2009-07-10
 Rek'Sai, The Void Burrower, Diver, 2014-12-11
 Rell, The Iron Maiden, Vanguard, 2020-12-10
 Renata Glasc, The Chem-Baroness, Enchanter, 2022-02-17
-Renekton, The Butcher of the Sands, Juggernaut, 2011-01-18
-Rengar, The Pridestalker, Assassin, 2012-08-21
+Renekton, The Butcher of the Sands, Diver, 2011-01-18
+Rengar, The Pridestalker, Assassin/Diver, 2012-08-21
 Riven, The Exile, Skirmisher, 2011-09-14
-Rumble, The Mechanized Menace, Specialist, 2011-04-26
+Rumble, The Mechanized Menace, Battlemage, 2011-04-26
 Ryze, The Rune Mage, Battlemage, 2009-02-21
-Samira, The Desert Rose, Marksman, 2020-09-16
+Samira, The Desert Rose, Marksman, 2020-09-21
 Sejuani, Fury of the North, Vanguard, 2012-01-17
 Senna, The Redeemer, Marksman/Enchanter, 2019-11-10
 Seraphine, The Starry-Eyed Songstress, Burst/Enchanter, 2020-10-29
 Sett, The Boss, Juggernaut, 2020-01-14
 Shaco, The Demon Jester, Assassin, 2009-10-10
 Shen, The Eye of Twilight, Warden, 2010-03-24
-Shyvana, The Half-Dragon, Juggernaut, 2011-11-01
+Shyvana, The Half-Dragon, Diver, 2011-11-01
 Singed, The Mad Chemist, Specialist, 2009-04-18
-Sion, The Undead Juggernaut, Juggernaut, 2009-02-21
+Sion, The Undead Juggernaut, Vanguard, 2009-02-21
 Sivir, The Battle Mistress, Marksman, 2009-02-21
-Skarner, The Primordial Sovereign, Juggernaut, 2011-08-09
+Skarner, The Primordial Sovereign, Vanguard/Juggernaut, 2011-08-09
 Smolder, The Fiery Fledgling, Marksman, 2024-01-31
 Sona, Maven of the Strings, Enchanter, 2010-09-21
 Soraka, The Starchild, Enchanter, 2009-02-21
 Swain, The Noxian Grand General, Battlemage, 2010-10-05
-Sylas, The Unshackled, Skirmisher, 2019-01-25
-Syndra, The Dark Sovereign, Burst, 2012-09-12
+Sylas, The Unshackled, Burst/Skirmisher, 2019-01-25
+Syndra, The Dark Sovereign, Burst, 2012-09-13
 Tahm Kench, The River King, Warden, 2015-07-09
 Taliyah, The Stoneweaver, Battlemage, 2016-05-18
 Talon, The Blade's Shadow, Assassin, 2011-08-24
-Taric, The Shield of Valoran, Warden, 2009-08-19
+Taric, The Shield of Valoran, Enchanter/Warden, 2009-08-19
 Teemo, The Swift Scout, Specialist, 2009-02-21
 Thresh, The Chain Warden, Catcher, 2013-01-23
 Tristana, The Yordle Gunner, Marksman, 2009-02-21
@@ -141,9 +142,9 @@ Trundle, The Troll King, Juggernaut, 2010-12-01
 Tryndamere, The Barbarian King, Skirmisher, 2009-05-01
 Twisted Fate, The Card Master, Burst, 2009-02-21
 Twitch, The Plague Rat, Marksman, 2009-05-01
-Udyr, The Spirit Walker, Diver, 2009-12-02
+Udyr, The Spirit Walker, Juggernaut, 2009-12-02
 Urgot, The Dreadnought, Juggernaut, 2010-08-24
-Varus, The Arrow of Retribution, Marksman, 2012-05-08
+Varus, The Arrow of Retribution, Marksman/Artillery, 2012-05-08
 Vayne, The Night Hunter, Marksman, 2011-05-10
 Veigar, The Tiny Master of Evil, Burst, 2009-07-24
 Vel'Koz, The Eye of the Void, Artillery, 2014-02-27
@@ -154,15 +155,16 @@ Viktor, The Herald of the Arcane, Battlemage, 2011-12-29
 Vladimir, The Crimson Reaper, Battlemage, 2010-07-27
 Volibear, The Relentless Storm, Juggernaut, 2011-11-29
 Warwick, The Uncaged Wrath of Zaun, Diver, 2009-02-21
-Monkey King, The Wukong, Diver, 2011-07-26
+Wukong, The Monkey King, Diver, 2011-07-26
 Xayah, The Rebel, Marksman, 2017-04-19
 Xerath, The Magus Ascendant, Artillery, 2011-10-05
-Xin Zhao, The Seneschal of Demacia, Diver, 2010-03-16
+Xin Zhao, The Seneschal of Demacia, Diver, 2010-07-13
 Yasuo, The Unforgiven, Skirmisher, 2013-12-13
-Yone, The Unforgotten, Skirmisher, 2020-08-06
+Yone, The Unforgotten, Assassin/Skirmisher, 2020-08-06
 Yorick, Shepherd of Souls, Juggernaut, 2011-06-22
-Yunara, The Unbroken, Skirmisher, 2025-07-16
+Yunara, The Unbroken Faith, Marksman, 2025-07-16
 Yuumi, The Magical Cat, Enchanter, 2019-05-14
+Zaahen, The Unsundered, Skirmisher, 2025-11-19
 Zac, The Secret Weapon, Vanguard, 2013-03-29
 Zed, The Master of Shadows, Assassin, 2012-11-13
 Zeri, The Spark of Zaun, Marksman, 2022-01-20
