@@ -61,10 +61,11 @@ module.exports = {
           //found both teams
           if (row.participantid.trim() === "200") {
             stack.push(row);
-
-            //find game_id
-            const gameId = games.find(({date}) => date.getTime() === (new Date(stack[0].date)).getTime()).games_id;
             
+            // find game_id
+            const dateObj = new Date(stack[0].date);
+            const gameId = games.find(({date}) => date.getTime() === (dateObj).getTime());
+
             //find team_id
             const team1Id = teams.find(({team_name}) => team_name === stack[0].teamname.trim()).teams_id;
             const team2Id = teams.find(({team_name}) => team_name === stack[1].teamname.trim()).teams_id;
