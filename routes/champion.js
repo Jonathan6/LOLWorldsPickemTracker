@@ -39,7 +39,7 @@ router.get('/name/:name', async (req, res) => {
   try {
     const champion = await Champion.findOne({
       where: {
-        champion_name: req.params.name
+        name: req.params.name
       }
     });
 
