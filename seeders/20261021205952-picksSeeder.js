@@ -77,7 +77,6 @@ module.exports = {
               pickOrder.push(team2.pick5);
 
               var count = 1;
-              console.log(champions);
               pickOrder.forEach((champion_name) => {
                 //find champion id
                 const championId = champions.find(({name}) => name === champion_name).champions_id;
