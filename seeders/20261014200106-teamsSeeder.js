@@ -16,7 +16,6 @@ module.exports = {
 
     const names = await new Promise((resolve, reject) => {
       const results = [];
-      console.log(results);
       fs.createReadStream(path.join(__dirname, filePath))
         .pipe(csv())
         .on('data', (row) => {
